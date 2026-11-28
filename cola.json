@@ -304,8 +304,10 @@
     "caption": "captions/2026-11-28-consejo-de-asesores-x1.1.txt",
     "portada_ms": 2091,
     "hora": "2026-11-28T15:00:00-03:00",
-    "estado": "manual",
-    "prueba": "auto"
+    "estado": "publicado",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgS2WzftXYa/",
+    "publicado": "2026-11-28T18:01:02+0000"
   },
   {
     "video": "2026-11-29-claude-ve-videos.mp4",
