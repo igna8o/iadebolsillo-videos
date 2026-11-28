@@ -302,5 +302,12 @@
     "hora": "2026-11-28T15:00:00-03:00",
     "estado": "manual",
     "prueba": "auto"
+  },
+  {
+    "video": "2026-11-29-claude-ve-videos.mp4",
+    "caption": "captions/2026-11-29-claude-ve-videos.txt",
+    "portada_ms": 2600,
+    "hora": "2026-11-28T16:00:00-03:00",
+    "estado": "manual"
   }
 ]
