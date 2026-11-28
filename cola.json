@@ -348,5 +348,15 @@
     "prueba": "auto",
     "link": "https://www.instagram.com/reel/DgS2sEBBoBu/",
     "publicado": "2026-11-28T18:03:56+0000"
+  },
+  {
+    "video": "2026-11-29-claude-ve-videos.mp4",
+    "caption": "captions/2026-11-29-claude-ve-videos.txt",
+    "portada_ms": 2600,
+    "hora": "2026-11-28T18:18:00-03:00",
+    "estado": "publicado",
+    "link": "https://www.instagram.com/reel/DgTM7WtJd1c/",
+    "publicado": "2026-11-28T21:18:12+0000",
+    "nota": "reel común (no de prueba), mismo video que DgSj5r7F21b"
   }
 ]
