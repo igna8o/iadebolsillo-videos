@@ -1,0 +1,17 @@
+En Claude ahora dice "Plugins"… ¿y eso qué es? 👇
+
+Es el lugar donde Claude junta todo lo que le sumás:
+• Skills: le enseñan a hacer algo (planillas, presentaciones, documentos…).
+• Conectores: lo enchufan a tus apps (Gmail, Drive, Calendario…).
+
+Antes se llamaba "Personalizar". Lo que ya tenías sigue instalado: entrá a Plugins → Tus plugins → Mostrar todo.
+
+Ya está en los planes Free, Pro, Max y Ultra, en la web y en la app de escritorio.
+
+Al conectar tus apps, pensá qué datos le das: no conectes nada con datos sensibles (DNI, claves, datos de clientes).
+
+Guardalo en el bolsillo 👖
+
+Fuente: centro de ayuda de Claude (noviembre de 2026).
+
+#inteligenciaartificial #claude #claudeai #iaenespañol #tips #trucosdeia #aprenderia #plugins
