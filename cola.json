@@ -307,7 +307,10 @@
     "video": "2026-11-29-claude-ve-videos.mp4",
     "caption": "captions/2026-11-29-claude-ve-videos.txt",
     "portada_ms": 2600,
-    "hora": "2026-11-28T16:00:00-03:00",
-    "estado": "manual"
+    "hora": "2026-11-28T12:19:00-03:00",
+    "estado": "publicado",
+    "link": "https://www.instagram.com/reel/DgSj5r7F21b/",
+    "publicado": "2026-11-28T15:19:48+0000",
+    "prueba": "auto"
   }
 ]
