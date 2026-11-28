@@ -284,8 +284,10 @@
     "caption": "captions/2026-12-14-plugins-x1.1.txt",
     "portada_ms": 1455,
     "hora": "2026-11-28T12:25:45-03:00",
-    "estado": "manual",
-    "prueba": "auto"
+    "estado": "publicado",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgSko-RN5I1/",
+    "publicado": "2026-11-28T15:26:09+0000"
   },
   {
     "video": "2026-11-28-consejo-de-asesores.mp4",
