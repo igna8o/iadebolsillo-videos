@@ -1,0 +1,24 @@
+¿Le pasaste un video a Claude? No lo puede ver 👇
+
+Claude entiende texto e imágenes, pero video no. Gemini sí: mira la imagen y escucha el audio a la vez.
+
+Watch es una skill gratis que le presta a Claude los ojos de Gemini:
+🎬 Claude le pasa el video a Gemini
+👀 Gemini lo mira y lo escucha
+📝 y le devuelve lo que vio, con los minutos
+
+Sirve para:
+✅ resumir una clase
+✅ sacar los pasos de un tutorial
+✅ revisar tu propio reel antes de subirlo
+
+Qué necesitás: Claude Code (planes pagos; no anda en el chat común ni en Cowork) y una clave gratis de Google AI Studio. También usa Python y FFmpeg en tu compu: si no los tenés, pedile a Claude que te ayude a instalarlos.
+Está en GitHub: github.com/bradautomates/claude-video
+
+Ojo: con la clave gratis, Google puede usar lo que le mandás para mejorar sus productos. No le pases videos privados.
+
+Guardalo en el bolsillo 👖
+
+Las pantallas del video son una recreación. Fuentes: github.com/bradautomates/claude-video y support.claude.com (noviembre de 2026).
+
+#inteligenciaartificial #claude #claudeai #gemini #iaenespañol #skills #claudecode #productividad #github
