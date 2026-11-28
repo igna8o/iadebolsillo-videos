@@ -286,5 +286,21 @@
     "hora": "2026-11-28T12:25:45-03:00",
     "estado": "manual",
     "prueba": "auto"
+  },
+  {
+    "video": "2026-11-28-consejo-de-asesores.mp4",
+    "caption": "captions/2026-11-28-consejo-de-asesores.txt",
+    "portada_ms": 2300,
+    "hora": "2026-11-28T14:00:00-03:00",
+    "estado": "manual",
+    "prueba": "auto"
+  },
+  {
+    "video": "2026-11-28-consejo-de-asesores-x1.1.mp4",
+    "caption": "captions/2026-11-28-consejo-de-asesores-x1.1.txt",
+    "portada_ms": 2091,
+    "hora": "2026-11-28T15:00:00-03:00",
+    "estado": "manual",
+    "prueba": "auto"
   }
 ]

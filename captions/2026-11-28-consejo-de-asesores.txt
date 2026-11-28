@@ -1,0 +1,23 @@
+¿Le preguntás a Claude si tu idea es buena? Casi siempre te dice que sí 👇
+
+Y si le decís lo contrario… también. Así no te sirve para decidir.
+
+LLM Council es una skill gratis que arma un consejo de 5 asesores:
+🔴 uno te lleva la contra
+🟡 otro va a la raíz del problema
+🟢 otro lo ve en grande
+🔵 otro lo mira de afuera, sin contexto
+🟣 y otro te pregunta qué hacés el lunes
+Después se corrigen entre ellos sin saber quién dijo qué, y un "presidente" te da un veredicto y un solo paso.
+
+Sirve para decisiones grandes (contratar, subir precios, cambiar de trabajo), no para preguntas simples.
+
+Está en GitHub: github.com/aiwithremy/claude-skills-llm-council (la hizo Ole Lehmann). Pegale el link a Claude y pedile que te la instale. Funciona en Claude Code y Cowork, que son de los planes pagos.
+
+Ojo: cada consulta arma unos 11 "ayudantes", así que gasta bastante de tu límite. Usalo cuando la decisión lo vale.
+
+Guardalo en el bolsillo 👖
+
+Las pantallas del video son una recreación. Fuente: github.com/aiwithremy/claude-skills-llm-council (noviembre de 2026).
+
+#inteligenciaartificial #claude #claudeai #iaenespañol #skills #decisiones #emprendedores #productividad #github
