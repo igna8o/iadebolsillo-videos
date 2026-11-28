@@ -294,8 +294,10 @@
     "caption": "captions/2026-11-28-consejo-de-asesores.txt",
     "portada_ms": 2300,
     "hora": "2026-11-28T14:00:00-03:00",
-    "estado": "manual",
-    "prueba": "auto"
+    "estado": "publicado",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgSviRihV81/",
+    "publicado": "2026-11-28T17:01:44+0000"
   },
   {
     "video": "2026-11-28-consejo-de-asesores-x1.1.mp4",
