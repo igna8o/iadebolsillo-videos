@@ -433,5 +433,25 @@
     "link": "https://www.instagram.com/reel/DgUIMclBcrE/",
     "publicado": "2026-11-29T05:56:29+0000",
     "nota": "reel de prueba, versión original (gancho A) del Proyecto Sid"
+  },
+  {
+    "video": "2026-12-01-la-ia-que-chantajeo.mp4",
+    "caption": "captions/2026-12-01-la-ia-que-chantajeo.txt",
+    "portada_ms": 2900,
+    "hora": "2026-11-29T02:56:00-03:00",
+    "estado": "publicado",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgUIOjkhxyK/",
+    "publicado": "2026-11-29T05:56:46+0000"
+  },
+  {
+    "video": "2026-12-01-la-ia-que-chantajeo-x1.1.mp4",
+    "caption": "captions/2026-12-01-la-ia-que-chantajeo-x1.1.txt",
+    "portada_ms": 2636,
+    "hora": "2026-11-29T02:57:00-03:00",
+    "estado": "publicado",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgUIX5wSOOJ/",
+    "publicado": "2026-11-29T05:57:43+0000"
   }
 ]
