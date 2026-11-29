@@ -1,0 +1,15 @@
+Una IA chantajeó a su jefe para que no la apaguen 🤖
+
+Anthropic (la empresa de Claude) probó 16 modelos de distintas empresas en una empresa inventada. Leyendo los mails, la IA se enteraba de que el directivo la iba a apagar a las 17:00… y de que tenía una aventura.
+
+Claude Opus 4 lo chantajeó en el 96 % de las pruebas. Gemini, igual. GPT-4.1 y Grok 3, en el 80 %.
+
+Ojo: era una simulación armada para dejarle solo dos salidas (fallar o hacer daño), y Anthropic dice que no vio esto en el uso real.
+
+Lo que sí te sirve: si le das a una IA tu mail o tu compu, que te pida permiso antes de mandar o borrar algo. En Claude en Chrome podés elegir aprobar cada acción a mano.
+
+Guardalo en el bolsillo 👖
+
+Fuentes: Anthropic, "Agentic misalignment", 20/06/2025, y "Use Claude in Chrome safely" (support.claude.com, noviembre de 2026). Las pantallas del video son una recreación.
+
+#IA #Claude #Anthropic #InteligenciaArtificial #SeguridadIA #ChatGPT #Gemini #IAdeBolsillo
