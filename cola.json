@@ -422,5 +422,16 @@
     "link": "https://www.instagram.com/reel/DgUCKweirOo/",
     "publicado": "2026-11-29T05:03:32+0000",
     "nota": "reel de prueba, variante con el gancho C"
+  },
+  {
+    "video": "2026-11-29-ias-en-minecraft.mp4",
+    "caption": "captions/2026-11-29-ias-en-minecraft.txt",
+    "portada_ms": 1700,
+    "estado": "publicado",
+    "hora": "2026-11-29T02:56:00-03:00",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgUIMclBcrE/",
+    "publicado": "2026-11-29T05:56:29+0000",
+    "nota": "reel de prueba, versión original (gancho A) del Proyecto Sid"
   }
 ]
