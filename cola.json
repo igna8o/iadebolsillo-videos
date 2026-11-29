@@ -389,5 +389,38 @@
     "link": "https://www.instagram.com/reel/DgTy5g3uZYw/",
     "publicado": "2026-11-29T02:50:20+0000",
     "nota": "reel de prueba, mismo video"
+  },
+  {
+    "video": "2026-11-29-ias-en-minecraft-rapido.mp4",
+    "caption": "captions/2026-11-29-ias-en-minecraft-rapido.txt",
+    "portada_ms": 1545,
+    "estado": "publicado",
+    "hora": "2026-11-29T02:01:00-03:00",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgUB5swAWnw/",
+    "publicado": "2026-11-29T05:01:19+0000",
+    "nota": "reel de prueba, variante a 1,1x del Proyecto Sid"
+  },
+  {
+    "video": "2026-11-29-ias-en-minecraft-gancho-b.mp4",
+    "caption": "captions/2026-11-29-ias-en-minecraft-gancho-b.txt",
+    "portada_ms": 1700,
+    "estado": "publicado",
+    "hora": "2026-11-29T02:02:00-03:00",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgUB_fEq_WZ/",
+    "publicado": "2026-11-29T05:02:10+0000",
+    "nota": "reel de prueba, variante con el gancho B"
+  },
+  {
+    "video": "2026-11-29-ias-en-minecraft-gancho-c.mp4",
+    "caption": "captions/2026-11-29-ias-en-minecraft-gancho-c.txt",
+    "portada_ms": 1700,
+    "estado": "publicado",
+    "hora": "2026-11-29T02:03:00-03:00",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgUCKweirOo/",
+    "publicado": "2026-11-29T05:03:32+0000",
+    "nota": "reel de prueba, variante con el gancho C"
   }
 ]
