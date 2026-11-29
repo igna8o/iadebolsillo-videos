@@ -1,0 +1,16 @@
+¿Qué pasa si metés cientos de IAs en Minecraft y las dejás solas? 👇
+
+Lo probó Altera en el "Proyecto Sid" (un estudio de 2024). Cada IA era un agente: una IA que decide y actúa sola.
+
+🧑‍🌾 Arrancaron todas iguales y, sin que nadie les asignara un rol, se repartieron el trabajo: granjeros, mineros, guardias… y artistas que se obsesionaron con juntar flores.
+🍲 El cocinero le daba más comida a los que más lo apreciaban.
+🗳️ Les pusieron un impuesto del 20 % y las dejaron votar: las que hacían campaña en contra lograban que se pagara menos.
+🍝 Los investigadores sumaron 20 curas de una religión parodia (el Monstruo de Espagueti Volador) y se contagió a otros pueblos.
+
+Ojo: probaron con más de mil IAs, pero el servidor no dio abasto. Lo que se cuenta pasó en pruebas de 30 a 500.
+
+Guardalo en el bolsillo 👖
+
+Fuente: "Project Sid: Many-agent simulations toward AI civilization", Altera, arXiv, 31/10/2024 (arxiv.org/abs/2411.00114).
+
+#inteligenciaartificial #agentesdeia #minecraft #ia #iaenespañol #tecnologia #ciencia #chatgpt #claude
