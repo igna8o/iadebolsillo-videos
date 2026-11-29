@@ -496,5 +496,16 @@
     "link": "https://www.instagram.com/reel/DgVhI8ZMRf0/",
     "publicado": "2026-11-29T18:53:21+0000",
     "nota": "v2 al feed principal (reel normal)"
+  },
+  {
+    "video": "2026-12-16-chat-de-whatsapp.mp4",
+    "caption": "captions/2026-12-16-chat-de-whatsapp.txt",
+    "portada_ms": 10200,
+    "hora": "2026-11-29T18:44:00-03:00",
+    "estado": "publicado",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgV0w6WiFf9/",
+    "publicado": "2026-11-29T21:44:51+0000",
+    "nota": "reel de prueba, gancho A (Le pasé mi grupo de WhatsApp a Claude)"
   }
 ]
