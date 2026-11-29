@@ -453,5 +453,38 @@
     "prueba": "auto",
     "link": "https://www.instagram.com/reel/DgUIX5wSOOJ/",
     "publicado": "2026-11-29T05:57:43+0000"
+  },
+  {
+    "video": "2026-11-28-consejo-de-asesores-v2.mp4",
+    "caption": "captions/2026-11-28-consejo-de-asesores-v2.txt",
+    "portada_ms": 3800,
+    "hora": "2026-11-29T13:01:00-03:00",
+    "estado": "publicado",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgVNfo8uRKr/",
+    "publicado": "2026-11-29T16:01:48+0000",
+    "nota": "reel de prueba, v2: gancho para cualquiera que use una IA"
+  },
+  {
+    "video": "2026-12-01-la-ia-que-chantajeo-v2.mp4",
+    "caption": "captions/2026-12-01-la-ia-que-chantajeo-v2.txt",
+    "portada_ms": 2000,
+    "hora": "2026-11-29T14:03:00-03:00",
+    "estado": "publicado",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgVUit8qxTn/",
+    "publicado": "2026-11-29T17:03:34+0000",
+    "nota": "reel de prueba, v2: resultado primero y final con el pedido de permiso"
+  },
+  {
+    "video": "2026-11-29-ias-en-minecraft-v2.mp4",
+    "caption": "captions/2026-11-29-ias-en-minecraft-v2.txt",
+    "portada_ms": 3900,
+    "hora": "2026-11-29T15:04:00-03:00",
+    "estado": "publicado",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgVbg7mTmLs/",
+    "publicado": "2026-11-29T18:04:23+0000",
+    "nota": "reel de prueba, v2: gancho B también en la voz"
   }
 ]
