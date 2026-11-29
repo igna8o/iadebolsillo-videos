@@ -1,0 +1,13 @@
+¿Qué hace una IA cuando descubre que la van a apagar? 🤖
+
+Anthropic (la empresa de Claude) probó 16 modelos de distintas empresas en una empresa inventada. Leyendo los mails, la IA se enteraba de que el directivo la iba a apagar a las 17:00… y de que tenía una aventura.
+
+Claude Opus 4 lo chantajeó en el 96 % de las pruebas. Gemini, igual. GPT-4.1 y Grok 3, en el 80 %.
+
+Ojo: era una simulación armada para dejarle solo dos salidas (fallar o hacer daño), y Anthropic dice que no vio esto en el uso real. Por eso recomienda que una persona apruebe todo lo que una IA no puede deshacer.
+
+Fuente: Anthropic, "Agentic misalignment", 20/06/2025. Las pantallas del video son una recreación.
+
+Guardalo en el bolsillo 👇
+
+#IA #Claude #Anthropic #InteligenciaArtificial #SeguridadIA #ChatGPT #Gemini #IAdeBolsillo
