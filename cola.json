@@ -529,5 +529,16 @@
     "link": "https://www.instagram.com/reel/DgWXTV7hDWI/",
     "publicado": "2026-11-30T02:46:37+0000",
     "nota": "variante gancho B (Hackeá tu tele con Claude Code)"
+  },
+  {
+    "video": "2026-12-17-tele-sin-publicidad-v2.mp4",
+    "caption": "captions/2026-12-17-tele-sin-publicidad-v2.txt",
+    "portada_ms": 500,
+    "hora": "2026-11-30T08:50:00-03:00",
+    "estado": "publicado",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgXVfztTJnO/",
+    "publicado": "2026-11-30T11:50:03+0000",
+    "nota": "v2 corta (21 s), título Hackeá tu tele con Claude Code"
   }
 ]
