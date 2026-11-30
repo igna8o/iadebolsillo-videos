@@ -518,5 +518,16 @@
     "link": "https://www.instagram.com/reel/DgWPtIoifC3/",
     "publicado": "2026-11-30T01:40:15+0000",
     "nota": "reel de prueba, gancho A (Sacale la publicidad a tu tele)"
+  },
+  {
+    "video": "2026-12-17-tele-sin-publicidad-gancho-b.mp4",
+    "caption": "captions/2026-12-17-tele-sin-publicidad-gancho-b.txt",
+    "portada_ms": 1600,
+    "hora": "2026-11-29T23:45:00-03:00",
+    "estado": "publicado",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgWXTV7hDWI/",
+    "publicado": "2026-11-30T02:46:37+0000",
+    "nota": "variante gancho B (Hackeá tu tele con Claude Code)"
   }
 ]
