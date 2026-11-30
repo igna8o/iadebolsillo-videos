@@ -535,10 +535,21 @@
     "caption": "captions/2026-12-17-tele-sin-publicidad-v2.txt",
     "portada_ms": 500,
     "hora": "2026-11-30T08:50:00-03:00",
-    "estado": "publicado",
+    "estado": "borrado",
     "prueba": "auto",
     "link": "https://www.instagram.com/reel/DgXVfztTJnO/",
     "publicado": "2026-11-30T11:50:03+0000",
-    "nota": "v2 corta (21 s), título Hackeá tu tele con Claude Code"
+    "nota": "v2 corta: salió horizontal (1920x1080, renderizada sin --size); borrado de Instagram el 30/11"
+  },
+  {
+    "video": "2026-12-17-tele-sin-publicidad-v2-vertical.mp4",
+    "caption": "captions/2026-12-17-tele-sin-publicidad-v2-vertical.txt",
+    "portada_ms": 500,
+    "hora": "2026-11-30T10:49:00-03:00",
+    "estado": "publicado",
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgXjMb2Bcgj/",
+    "publicado": "2026-11-30T13:49:43+0000",
+    "nota": "v2 corta (21 s) corregida en vertical, título Hackeá tu tele con Claude Code"
   }
 ]
