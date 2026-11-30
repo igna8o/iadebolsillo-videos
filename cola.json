@@ -568,9 +568,11 @@
     "caption": "captions/2026-12-16-chat-de-whatsapp-gancho-b.txt",
     "portada_ms": 10200,
     "hora": "2026-11-30T12:50:00-03:00",
-    "estado": "manual",
+    "estado": "publicado",
     "prueba": "auto",
-    "nota": "variante gancho B: título Los mejores momentos de tu grupo"
+    "nota": "variante gancho B: título Los mejores momentos de tu grupo",
+    "link": "https://www.instagram.com/reel/DgXxIq4Tn2C/",
+    "publicado": "2026-11-30T15:51:36+0000"
   },
   {
     "video": "2026-12-17-tele-sin-publicidad-v2-gancho-c.mp4",
