@@ -1,0 +1,29 @@
+¿Tu tele te llena el inicio de publicidad? 📺 Claude Code te la saca 👇
+
+Todo empezó con un tuit: alguien le pasó a Claude Code el modelo de la tele de sus viejos. La encontró en el wifi, apagó 25 apps que nadie pidió, la publicidad y el rastreo, y le armó un inicio nuevo, limpio.
+
+Hoy es un proyecto gratis en GitHub: github.com/Gathin23/cleanyourtv (tiene instrucciones en español).
+
+Cómo se hace:
+1️⃣ En la tele: Ajustes → Preferencias del dispositivo → Información → tocá 7 veces "Compilación" → Opciones para desarrolladores → prendé la depuración USB.
+2️⃣ En la compu (en el mismo wifi): abrí Claude Code, pegale el link y el modelo de tu tele.
+3️⃣ Contestale lo que te pregunta: antes de apagar algo que usás, te consulta.
+
+✅ Anda en más de 500 modelos con Android TV o Google TV (TCL, Sony, Xiaomi, Philips, Noblex, BGH…).
+❌ Samsung y LG no: no usan Android.
+↩️ ¿No te gustó? Se vuelve atrás con una línea. No se borra nada, solo se apaga.
+
+Ojo:
+• Saca la publicidad del inicio, no la de adentro de las apps (YouTube sigue igual).
+• Al terminar, apagá la depuración USB.
+• Hacelo en una tele tuya: puede afectar la garantía.
+• Claude Code viene con los planes pagos (Pro o más).
+• El único sitio oficial es cleanyour.tv; otros con nombre parecido no son del proyecto.
+
+Las pantallas del video son una recreación.
+
+Guardalo en el bolsillo 👖
+
+Fuente: github.com/Gathin23/cleanyourtv y claude.com/pricing (noviembre de 2026).
+
+#inteligenciaartificial #claude #claudeai #iaenespañol #github #smarttv #androidtv #googletv #tecnologia
