@@ -557,9 +557,11 @@
     "caption": "captions/2026-12-17-tele-sin-publicidad-v2-gancho-a.txt",
     "portada_ms": 500,
     "hora": "2026-11-30T11:50:00-03:00",
-    "estado": "manual",
+    "estado": "publicado",
     "prueba": "auto",
-    "nota": "variante de la v2 corta: título Sacale la publicidad a tu tele"
+    "nota": "variante de la v2 corta: título Sacale la publicidad a tu tele",
+    "link": "https://www.instagram.com/reel/DgXqKPXh487/",
+    "publicado": "2026-11-30T14:50:40+0000"
   },
   {
     "video": "2026-12-16-chat-de-whatsapp-gancho-b.mp4",
