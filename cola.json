@@ -600,9 +600,11 @@
     "caption": "captions/2026-12-18-compu-lenta-gancho-b.txt",
     "portada_ms": 1100,
     "hora": "2026-11-30T22:06:00-03:00",
-    "estado": "manual",
+    "estado": "publicado",
     "nota": "variante gancho B: título Antes de formatear tu compu",
-    "prueba": "auto"
+    "prueba": "auto",
+    "link": "https://www.instagram.com/reel/DgZF88fBMpw/",
+    "publicado": "2026-12-01T04:12:45+0000"
   },
   {
     "video": "2026-12-18-compu-lenta-gancho-c.mp4",
