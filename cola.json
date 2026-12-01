@@ -584,5 +584,31 @@
     "nota": "variante de la v2 corta: título Chau publicidad en tu tele",
     "link": "https://www.instagram.com/reel/DgX3_xzP3SJ/",
     "publicado": "2026-11-30T16:51:30+0000"
+  },
+  {
+    "video": "2026-12-18-compu-lenta.mp4",
+    "caption": "captions/2026-12-18-compu-lenta.txt",
+    "portada_ms": 1100,
+    "hora": "2026-11-30T21:06:00-03:00",
+    "estado": "manual",
+    "nota": "reel principal: ¿Tu compu anda lenta?"
+  },
+  {
+    "video": "2026-12-18-compu-lenta-gancho-b.mp4",
+    "caption": "captions/2026-12-18-compu-lenta-gancho-b.txt",
+    "portada_ms": 1100,
+    "hora": "2026-11-30T22:06:00-03:00",
+    "estado": "manual",
+    "nota": "variante gancho B: título Antes de formatear tu compu",
+    "prueba": "auto"
+  },
+  {
+    "video": "2026-12-18-compu-lenta-gancho-c.mp4",
+    "caption": "captions/2026-12-18-compu-lenta-gancho-c.txt",
+    "portada_ms": 1100,
+    "hora": "2026-11-30T23:06:00-03:00",
+    "estado": "manual",
+    "nota": "variante gancho C: título Tu compu no está vieja",
+    "prueba": "auto"
   }
 ]
