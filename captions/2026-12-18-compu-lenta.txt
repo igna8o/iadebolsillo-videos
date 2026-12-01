@@ -1,0 +1,27 @@
+¿Tu compu anda lenta? 🐢 Antes de formatearla, preguntale a Claude Code 👇
+
+Le pedí que revise la nuestra, sin cambiar nada. Encontró:
+• 12 programas que arrancaban solos al prenderla
+• 11 días sin reiniciar
+• 1,6 GB de memoria libre, de 13,8
+• El disco, bien (584 GB libres): no era eso
+• Y lo que más memoria usaba… la app de Claude, abierta haciendo la revisión 😅
+
+Cómo se pide:
+1️⃣ Abrí Claude Code y escribile: "Mi compu anda lenta. Fijate qué la frena, sin cambiar nada: qué arranca solo, qué usa más memoria, cuánto disco queda y hace cuánto no reinicio."
+2️⃣ Antes de correr cada comando, te pide permiso.
+3️⃣ Lo que no usás lo apagás vos. En Windows: Administrador de tareas → Aplicaciones de arranque. En Mac, pedile que te diga dónde.
+4️⃣ Reiniciá. ¿Sigue lenta? Recién ahí pensá en formatear.
+
+Ojo:
+• No siempre mejora igual: depende de tu compu.
+• No apagues lo que no conocés (el antivirus, el audio): si dudás, preguntale a Claude qué es.
+• Claude Code viene con los planes pagos (Pro o más), no con el gratis.
+
+Los números son de nuestra compu; las pantallas son una recreación.
+
+Guardalo en el bolsillo 👖
+
+Fuente: claude.com/pricing (30/11/2026).
+
+#inteligenciaartificial #claude #claudeai #claudecode #iaenespañol #computadora #windows #trucosdepc #tecnologia
