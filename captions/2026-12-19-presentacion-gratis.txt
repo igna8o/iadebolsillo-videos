@@ -1,0 +1,20 @@
+Tu presentación entera, gratis y en PowerPoint 📊 Con 3 pedidos a Claude 👇
+
+Antes: fijate en Configuración › Capacidades que esté prendido "Crear y editar archivos". Viene en el plan gratis (y prendido de fábrica).
+
+1️⃣ Subí tus apuntes y pedile: "Armá una presentación de diez diapositivas, una idea por diapositiva, en PowerPoint."
+2️⃣ Para que no se note la IA: "Diseño limpio, letra grande, un ícono por diapositiva y nada de párrafos."
+3️⃣ Para exponerla: "Escribime qué decir en cada diapositiva, en treinta segundos, como si se lo contara a un amigo."
+
+La descargás y la abrís en PowerPoint o en Google Slides para cambiar lo que quieras.
+
+Ojo:
+• Crear archivos gasta más de tu límite que un chat común.
+• Revisá los datos antes de exponer: la IA se puede equivocar.
+• No subas datos sensibles (DNI, claves, datos de clientes).
+
+Guardalo en el bolsillo 👖
+
+Fuente: support.claude.com, "Create and edit files with Claude" (01/12/2026).
+
+#inteligenciaartificial #claude #claudeai #powerpoint #presentaciones #iaenespañol #estudiantes #productividad #tecnologia
