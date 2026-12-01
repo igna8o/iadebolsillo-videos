@@ -590,8 +590,10 @@
     "caption": "captions/2026-12-18-compu-lenta.txt",
     "portada_ms": 1100,
     "hora": "2026-11-30T21:06:00-03:00",
-    "estado": "manual",
-    "nota": "reel principal: ¿Tu compu anda lenta?"
+    "estado": "publicado",
+    "nota": "reel principal: ¿Tu compu anda lenta?",
+    "link": "https://www.instagram.com/reel/DgYqGQEzIIh/",
+    "publicado": "2026-12-01T00:09:21+0000"
   },
   {
     "video": "2026-12-18-compu-lenta-gancho-b.mp4",
