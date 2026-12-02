@@ -627,5 +627,15 @@
     "prueba": "auto",
     "link": "https://www.instagram.com/reel/DgbErIiR0iv/",
     "publicado": "2026-12-01T22:40:14+0000"
+  },
+  {
+    "video": "2026-12-20-lo-que-claude-sabe.mp4",
+    "caption": "captions/2026-12-20-lo-que-claude-sabe.txt",
+    "portada_ms": 2400,
+    "hora": "2026-12-02T17:44:00-03:00",
+    "estado": "publicado",
+    "nota": "gancho A: ¿Qué sabe Claude de vos que nunca le contaste? (feed principal)",
+    "link": "https://www.instagram.com/reel/DgdcQOaqNd2/",
+    "publicado": "2026-12-02T20:44:37+0000"
   }
 ]
