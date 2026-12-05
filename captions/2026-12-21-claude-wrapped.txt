@@ -1,0 +1,16 @@
+Spotify ya te mostró tu año. ¿Y Claude? 🎧
+
+Claude Wrapped es una skill gratis que arma tu año con Claude como un Wrapped: tu primer mensaje, los días, las horas, tus skills más usadas, cuánto te hubiera costado sin el plan y tu personalidad. Al final, una tarjeta para compartir.
+
+Cómo: pegale el link a Claude Code y pedile que te la instale. Después escribí /claude-wrapped.
+👉 github.com/nateherkai/claude-wrapped
+
+Ojo:
+• Lo hizo un fan, no es de Anthropic. Está en inglés.
+• Necesita Claude Code (planes pagos) y lee tu historial en tu compu (no sube nada).
+• Claude Code guarda 30 días por defecto: si recién lo instalás, vas a ver tu último mes.
+• Los números del video son de ejemplo y las pantallas, una recreación.
+
+Guardalo en el bolsillo.
+
+#claude #inteligenciaartificial #ia #claudecode #wrapped #spotifywrapped #productividad #iadebolsillo
