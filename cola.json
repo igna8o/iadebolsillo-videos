@@ -1,661 +1,691 @@
 [
-  {
-    "video": "2026-11-13-agente-de-ia.mp4",
-    "caption": "captions/2026-11-13-agente-de-ia.txt",
-    "portada_ms": 1000,
-    "hora": "2026-11-14T13:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DfuldP4EUjt/",
-    "publicado": "2026-11-14T16:00:43+0000"
-  },
-  {
-    "video": "2026-11-17-modo-fantasma.mp4",
-    "caption": "captions/2026-11-17-modo-fantasma.txt",
-    "portada_ms": 1900,
-    "hora": "2026-11-14T16:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/Dfu6DXsGQc8/",
-    "publicado": "2026-11-14T19:00:37+0000"
-  },
-  {
-    "video": "2026-11-16-cuenta-del-asado.mp4",
-    "caption": "captions/2026-11-16-cuenta-del-asado.txt",
-    "portada_ms": 2000,
-    "hora": "2026-11-14T20:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DfvtR9EiS1K/",
-    "publicado": "2026-11-15T02:28:19+0000"
-  },
-  {
-    "video": "2026-11-21-leer-benchmarks.mp4",
-    "caption": "captions/2026-11-21-leer-benchmarks.txt",
-    "portada_ms": 1000,
-    "hora": "2026-11-15T22:30:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DfyLaZ6ivd2/",
-    "publicado": "2026-11-16T01:30:19+0000"
-  },
-  {
-    "video": "2026-11-23-pregunta-a-tus-notas.mp4",
-    "caption": "captions/2026-11-23-pregunta-a-tus-notas.txt",
-    "portada_ms": 1000,
-    "hora": "2026-11-16T08:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DfzNlkYitkT/",
-    "publicado": "2026-11-16T11:08:42+0000"
-  },
-  {
-    "video": "2026-11-25-batalla-3d.mp4",
-    "caption": "captions/2026-11-25-batalla-3d.txt",
-    "portada_ms": 3400,
-    "hora": "2026-11-16T12:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/Dfz1fFame8D/",
-    "publicado": "2026-11-16T16:57:18+0000"
-  },
-  {
-    "video": "2026-11-28-que-es-la-terminal.mp4",
-    "caption": "captions/2026-11-28-que-es-la-terminal.txt",
-    "portada_ms": 1650,
-    "hora": "2026-11-16T18:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/Df0cHASmNGJ/",
-    "publicado": "2026-11-16T22:34:40+0000"
-  },
-  {
-    "video": "2026-11-29-que-es-una-api.mp4",
-    "caption": "captions/2026-11-29-que-es-una-api.txt",
-    "portada_ms": 1100,
-    "hora": "2026-11-17T08:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/Df1xp_UAXuJ/",
-    "publicado": "2026-11-17T11:01:59+0000"
-  },
-  {
-    "video": "2026-11-27-que-es-html.mp4",
-    "caption": "captions/2026-11-27-que-es-html.txt",
-    "portada_ms": 2600,
-    "hora": "2026-11-17T12:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/Df2NM2hDw5P/",
-    "publicado": "2026-11-17T15:02:52+0000"
-  },
-  {
-    "video": "2026-11-26-tokens.mp4",
-    "caption": "captions/2026-11-26-tokens.txt",
-    "portada_ms": 1900,
-    "hora": "2026-11-17T15:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/Df2hyAAD4mp/",
-    "publicado": "2026-11-17T18:02:30+0000"
-  },
-  {
-    "video": "2026-11-20-vacaciones-en-pizarra.mp4",
-    "caption": "captions/2026-11-20-vacaciones-en-pizarra.txt",
-    "portada_ms": 2000,
-    "hora": "2026-11-17T18:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/Df22WmXiWaT/",
-    "publicado": "2026-11-17T21:02:16+0000"
-  },
-  {
-    "video": "2026-11-18-la-ia-alucina.mp4",
-    "caption": "captions/2026-11-18-la-ia-alucina.txt",
-    "portada_ms": 1200,
-    "hora": "2026-11-18T08:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/Df4XGitAkqC/",
-    "publicado": "2026-11-18T11:08:04+0000"
-  },
-  {
-    "video": "2026-11-18-que-es-mcp.mp4",
-    "caption": "captions/2026-11-18-que-es-mcp.txt",
-    "portada_ms": 1000,
-    "hora": "2026-11-18T12:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/Df4yY1bDS3q/",
-    "publicado": "2026-11-18T15:06:27+0000"
-  },
-  {
-    "video": "2026-11-18-agente-v2.mp4",
-    "caption": "captions/2026-11-18-agente-v2.txt",
-    "portada_ms": 1200,
-    "hora": "2026-11-18T18:24:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/Df5dsJQj_nm/",
-    "publicado": "2026-11-18T21:24:29+0000"
-  },
-  {
-    "video": "2026-11-18-buen-prompt.mp4",
-    "caption": "captions/2026-11-18-buen-prompt.txt",
-    "portada_ms": 2000,
-    "hora": "2026-11-18T19:41:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/Df5mgjADMu5/",
-    "publicado": "2026-11-18T22:41:27+0000"
-  },
-  {
-    "video": "2026-11-30-vibe-coding.mp4",
-    "caption": "captions/2026-11-30-vibe-coding.txt",
-    "portada_ms": 4400,
-    "hora": "2026-11-19T14:59:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/Df7rClhFMyr/",
-    "publicado": "2026-11-19T17:59:58+0000"
-  },
-  {
-    "video": "2026-12-01-siete-palabras.mp4",
-    "caption": "captions/2026-12-01-siete-palabras.txt",
-    "portada_ms": 1300,
-    "hora": "2026-11-19T21:04:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/Df8U1eLCkoC/",
-    "publicado": "2026-11-20T00:04:52+0000"
-  },
-  {
-    "video": "2026-12-02-edita-no-corrijas.mp4",
-    "caption": "captions/2026-12-02-edita-no-corrijas.txt",
-    "portada_ms": 1400,
-    "hora": "2026-11-21T23:59:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgByankD6F5/",
-    "publicado": "2026-11-22T02:59:27+0000"
-  },
-  {
-    "video": "2026-12-03-claude-usa-tu-compu.mp4",
-    "caption": "captions/2026-12-03-claude-usa-tu-compu.txt",
-    "portada_ms": 1000,
-    "hora": "2026-11-22T11:44:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgDDDpnnCCA/",
-    "publicado": "2026-11-22T14:44:10+0000"
-  },
-  {
-    "video": "2026-12-04-roadmap-ia.mp4",
-    "caption": "captions/2026-12-04-roadmap-ia.txt",
-    "portada_ms": 1300,
-    "hora": "2026-11-22T12:49:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgDKlRGDPao/",
-    "publicado": "2026-11-22T15:49:50+0000"
-  },
-  {
-    "video": "2026-12-05-chat-eterno.mp4",
-    "caption": "captions/2026-12-05-chat-eterno.txt",
-    "portada_ms": 1200,
-    "hora": "2026-11-22T18:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgD7dOfAs2m/",
-    "publicado": "2026-11-22T22:57:03+0000"
-  },
-  {
-    "video": "2026-12-06-marca-invisible.mp4",
-    "caption": "captions/2026-12-06-marca-invisible.txt",
-    "portada_ms": 1200,
-    "hora": "2026-11-23T08:00:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgFPqg0mR83/",
-    "publicado": "2026-11-23T11:12:49+0000"
-  },
-  {
-    "video": "2026-12-07-riemann.mp4",
-    "caption": "captions/2026-12-07-riemann.txt",
-    "portada_ms": 1300,
-    "hora": "2026-11-23T16:27:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgGIPgyDv4-/",
-    "publicado": "2026-11-23T19:27:11+0000"
-  },
-  {
-    "video": "2026-12-08-como-lo-hizo-claude.mp4",
-    "caption": "captions/2026-12-08-como-lo-hizo-claude.txt",
-    "portada_ms": 1400,
-    "hora": "2026-11-23T20:20:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgGi_JZEe1g/",
-    "publicado": "2026-11-23T23:20:53+0000"
-  },
-  {
-    "video": "2026-12-10-cuatro-interruptores.mp4",
-    "caption": "captions/2026-12-10-cuatro-interruptores.txt",
-    "portada_ms": 1200,
-    "hora": "2026-11-24T20:43:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgJKWJnnDe5/",
-    "publicado": "2026-11-24T23:43:15+0000"
-  },
-  {
-    "video": "2026-12-12-claude-apps.mp4",
-    "caption": "captions/2026-12-12-claude-apps.txt",
-    "portada_ms": 1300,
-    "hora": "2026-11-25T08:23:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgKachBsA9l/",
-    "publicado": "2026-11-25T11:23:14+0000"
-  },
-  {
-    "video": "2026-12-13-cinco-apps.mp4",
-    "caption": "captions/2026-12-13-cinco-apps.txt",
-    "portada_ms": 1200,
-    "hora": "2026-11-25T17:19:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgLXzxaBCit/",
-    "publicado": "2026-11-25T20:19:25+0000"
-  },
-  {
-    "video": "2026-12-15-app-ajena.mp4",
-    "caption": "captions/2026-12-15-app-ajena.txt",
-    "portada_ms": 1600,
-    "hora": "2026-11-26T07:57:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgM8Q5RKWCH/",
-    "publicado": "2026-11-26T10:57:15+0000"
-  },
-  {
-    "video": "2026-11-26-file-structure.mp4",
-    "caption": "captions/2026-11-26-file-structure.txt",
-    "portada_ms": 4200,
-    "hora": "2026-11-26T18:11:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgOClTwgx4h/",
-    "publicado": "2026-11-26T21:11:36+0000"
-  },
-  {
-    "video": "2026-11-27-celular-viejo.mp4",
-    "caption": "captions/2026-11-27-celular-viejo.txt",
-    "portada_ms": 1500,
-    "hora": "2026-11-27T21:09:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgQ7x_Lvw4X/",
-    "publicado": "2026-11-28T00:09:57+0000"
-  },
-  {
-    "video": "2026-12-14-plugins.mp4",
-    "caption": "captions/2026-12-14-plugins.txt",
-    "portada_ms": 1600,
-    "hora": "2026-11-28T11:25:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgSdt2nuI-r/",
-    "publicado": "2026-11-28T14:25:44+0000",
-    "prueba": "auto"
-  },
-  {
-    "video": "2026-12-14-plugins-x1.1.mp4",
-    "caption": "captions/2026-12-14-plugins-x1.1.txt",
-    "portada_ms": 1455,
-    "hora": "2026-11-28T12:25:45-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgSko-RN5I1/",
-    "publicado": "2026-11-28T15:26:09+0000"
-  },
-  {
-    "video": "2026-11-28-consejo-de-asesores.mp4",
-    "caption": "captions/2026-11-28-consejo-de-asesores.txt",
-    "portada_ms": 2300,
-    "hora": "2026-11-28T14:00:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgSviRihV81/",
-    "publicado": "2026-11-28T17:01:44+0000"
-  },
-  {
-    "video": "2026-11-28-consejo-de-asesores-x1.1.mp4",
-    "caption": "captions/2026-11-28-consejo-de-asesores-x1.1.txt",
-    "portada_ms": 2091,
-    "hora": "2026-11-28T15:00:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgS2WzftXYa/",
-    "publicado": "2026-11-28T18:01:02+0000"
-  },
-  {
-    "video": "2026-11-29-claude-ve-videos.mp4",
-    "caption": "captions/2026-11-29-claude-ve-videos.txt",
-    "portada_ms": 2600,
-    "hora": "2026-11-28T12:19:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgSj5r7F21b/",
-    "publicado": "2026-11-28T15:19:48+0000",
-    "prueba": "auto"
-  },
-  {
-    "video": "2026-11-10-que-ia-usar-para-que.mp4",
-    "caption": "captions/2026-11-10-que-ia-usar-para-que.txt",
-    "portada_ms": 1500,
-    "hora": "2026-11-28T13:18:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgSqk-xqwO0/",
-    "publicado": "2026-11-28T16:18:06+0000"
-  },
-  {
-    "video": "2026-11-10-que-ia-usar-para-que-x1.1.mp4",
-    "caption": "captions/2026-11-10-que-ia-usar-para-que-x1.1.txt",
-    "portada_ms": 1364,
-    "hora": "2026-11-28T14:39:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgSz3qMudFc/",
-    "publicado": "2026-11-28T17:39:18+0000"
-  },
-  {
-    "video": "2026-11-29-claude-ve-videos-x1.1.mp4",
-    "caption": "captions/2026-11-29-claude-ve-videos-x1.1.txt",
-    "portada_ms": 2364,
-    "hora": "2026-11-28T15:03:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgS2sEBBoBu/",
-    "publicado": "2026-11-28T18:03:56+0000"
-  },
-  {
-    "video": "2026-11-29-claude-ve-videos.mp4",
-    "caption": "captions/2026-11-29-claude-ve-videos.txt",
-    "portada_ms": 2600,
-    "hora": "2026-11-28T18:18:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgTM7WtJd1c/",
-    "publicado": "2026-11-28T21:18:12+0000",
-    "nota": "reel común (no de prueba), mismo video que DgSj5r7F21b"
-  },
-  {
-    "video": "2026-11-28-consejo-de-asesores.mp4",
-    "caption": "captions/2026-11-28-consejo-de-asesores.txt",
-    "portada_ms": 2300,
-    "hora": "2026-11-28T20:14:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgTaM20hEE6/",
-    "publicado": "2026-11-28T23:14:15+0000",
-    "nota": "reel común (no de prueba), mismo video que DgSviRihV81"
-  },
-  {
-    "video": "2026-11-30-claude-revisa-tu-wifi.mp4",
-    "caption": "captions/2026-11-30-claude-revisa-tu-wifi.txt",
-    "portada_ms": 1600,
-    "estado": "publicado",
-    "hora": "2026-11-28T23:49:00-03:00",
-    "link": "https://www.instagram.com/reel/DgTy0TuMMpA/",
-    "publicado": "2026-11-29T02:49:21+0000",
-    "nota": "reel común"
-  },
-  {
-    "video": "2026-11-30-claude-revisa-tu-wifi.mp4",
-    "caption": "captions/2026-11-30-claude-revisa-tu-wifi.txt",
-    "portada_ms": 1600,
-    "estado": "publicado",
-    "hora": "2026-11-28T23:50:00-03:00",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgTy5g3uZYw/",
-    "publicado": "2026-11-29T02:50:20+0000",
-    "nota": "reel de prueba, mismo video"
-  },
-  {
-    "video": "2026-11-29-ias-en-minecraft-rapido.mp4",
-    "caption": "captions/2026-11-29-ias-en-minecraft-rapido.txt",
-    "portada_ms": 1545,
-    "estado": "publicado",
-    "hora": "2026-11-29T02:01:00-03:00",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgUB5swAWnw/",
-    "publicado": "2026-11-29T05:01:19+0000",
-    "nota": "reel de prueba, variante a 1,1x del Proyecto Sid"
-  },
-  {
-    "video": "2026-11-29-ias-en-minecraft-gancho-b.mp4",
-    "caption": "captions/2026-11-29-ias-en-minecraft-gancho-b.txt",
-    "portada_ms": 1700,
-    "estado": "publicado",
-    "hora": "2026-11-29T02:02:00-03:00",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgUB_fEq_WZ/",
-    "publicado": "2026-11-29T05:02:10+0000",
-    "nota": "reel de prueba, variante con el gancho B"
-  },
-  {
-    "video": "2026-11-29-ias-en-minecraft-gancho-c.mp4",
-    "caption": "captions/2026-11-29-ias-en-minecraft-gancho-c.txt",
-    "portada_ms": 1700,
-    "estado": "publicado",
-    "hora": "2026-11-29T02:03:00-03:00",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgUCKweirOo/",
-    "publicado": "2026-11-29T05:03:32+0000",
-    "nota": "reel de prueba, variante con el gancho C"
-  },
-  {
-    "video": "2026-11-29-ias-en-minecraft.mp4",
-    "caption": "captions/2026-11-29-ias-en-minecraft.txt",
-    "portada_ms": 1700,
-    "estado": "publicado",
-    "hora": "2026-11-29T02:56:00-03:00",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgUIMclBcrE/",
-    "publicado": "2026-11-29T05:56:29+0000",
-    "nota": "reel de prueba, versión original (gancho A) del Proyecto Sid"
-  },
-  {
-    "video": "2026-12-01-la-ia-que-chantajeo.mp4",
-    "caption": "captions/2026-12-01-la-ia-que-chantajeo.txt",
-    "portada_ms": 2900,
-    "hora": "2026-11-29T02:56:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgUIOjkhxyK/",
-    "publicado": "2026-11-29T05:56:46+0000"
-  },
-  {
-    "video": "2026-12-01-la-ia-que-chantajeo-x1.1.mp4",
-    "caption": "captions/2026-12-01-la-ia-que-chantajeo-x1.1.txt",
-    "portada_ms": 2636,
-    "hora": "2026-11-29T02:57:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgUIX5wSOOJ/",
-    "publicado": "2026-11-29T05:57:43+0000"
-  },
-  {
-    "video": "2026-11-28-consejo-de-asesores-v2.mp4",
-    "caption": "captions/2026-11-28-consejo-de-asesores-v2.txt",
-    "portada_ms": 3800,
-    "hora": "2026-11-29T13:01:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgVNfo8uRKr/",
-    "publicado": "2026-11-29T16:01:48+0000",
-    "nota": "reel de prueba, v2: gancho para cualquiera que use una IA"
-  },
-  {
-    "video": "2026-12-01-la-ia-que-chantajeo-v2.mp4",
-    "caption": "captions/2026-12-01-la-ia-que-chantajeo-v2.txt",
-    "portada_ms": 2000,
-    "hora": "2026-11-29T14:03:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgVUit8qxTn/",
-    "publicado": "2026-11-29T17:03:34+0000",
-    "nota": "reel de prueba, v2: resultado primero y final con el pedido de permiso"
-  },
-  {
-    "video": "2026-11-29-ias-en-minecraft-v2.mp4",
-    "caption": "captions/2026-11-29-ias-en-minecraft-v2.txt",
-    "portada_ms": 3900,
-    "hora": "2026-11-29T15:04:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgVbg7mTmLs/",
-    "publicado": "2026-11-29T18:04:23+0000",
-    "nota": "reel de prueba, v2: gancho B también en la voz"
-  },
-  {
-    "video": "2026-11-29-ias-en-minecraft-v2.mp4",
-    "caption": "captions/2026-11-29-ias-en-minecraft-v2.txt",
-    "portada_ms": 3900,
-    "hora": "2026-11-29T15:53:00-03:00",
-    "estado": "publicado",
-    "link": "https://www.instagram.com/reel/DgVhI8ZMRf0/",
-    "publicado": "2026-11-29T18:53:21+0000",
-    "nota": "v2 al feed principal (reel normal)"
-  },
-  {
-    "video": "2026-12-16-chat-de-whatsapp.mp4",
-    "caption": "captions/2026-12-16-chat-de-whatsapp.txt",
-    "portada_ms": 10200,
-    "hora": "2026-11-29T18:44:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgV0w6WiFf9/",
-    "publicado": "2026-11-29T21:44:51+0000",
-    "nota": "reel de prueba, gancho A (Le pasé mi grupo de WhatsApp a Claude)"
-  },
-  {
-    "video": "2026-12-17-tele-sin-publicidad.mp4",
-    "caption": "captions/2026-12-17-tele-sin-publicidad.txt",
-    "portada_ms": 1600,
-    "hora": "2026-11-29T22:40:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgWPtIoifC3/",
-    "publicado": "2026-11-30T01:40:15+0000",
-    "nota": "reel de prueba, gancho A (Sacale la publicidad a tu tele)"
-  },
-  {
-    "video": "2026-12-17-tele-sin-publicidad-gancho-b.mp4",
-    "caption": "captions/2026-12-17-tele-sin-publicidad-gancho-b.txt",
-    "portada_ms": 1600,
-    "hora": "2026-11-29T23:45:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgWXTV7hDWI/",
-    "publicado": "2026-11-30T02:46:37+0000",
-    "nota": "variante gancho B (Hackeá tu tele con Claude Code)"
-  },
-  {
-    "video": "2026-12-17-tele-sin-publicidad-v2.mp4",
-    "caption": "captions/2026-12-17-tele-sin-publicidad-v2.txt",
-    "portada_ms": 500,
-    "hora": "2026-11-30T08:50:00-03:00",
-    "estado": "borrado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgXVfztTJnO/",
-    "publicado": "2026-11-30T11:50:03+0000",
-    "nota": "v2 corta: salió horizontal (1920x1080, renderizada sin --size); borrado de Instagram el 30/11"
-  },
-  {
-    "video": "2026-12-17-tele-sin-publicidad-v2-vertical.mp4",
-    "caption": "captions/2026-12-17-tele-sin-publicidad-v2-vertical.txt",
-    "portada_ms": 500,
-    "hora": "2026-11-30T10:49:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgXjMb2Bcgj/",
-    "publicado": "2026-11-30T13:49:43+0000",
-    "nota": "v2 corta (21 s) corregida en vertical, título Hackeá tu tele con Claude Code"
-  },
-  {
-    "video": "2026-12-17-tele-sin-publicidad-v2-gancho-a.mp4",
-    "caption": "captions/2026-12-17-tele-sin-publicidad-v2-gancho-a.txt",
-    "portada_ms": 500,
-    "hora": "2026-11-30T11:50:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "nota": "variante de la v2 corta: título Sacale la publicidad a tu tele",
-    "link": "https://www.instagram.com/reel/DgXqKPXh487/",
-    "publicado": "2026-11-30T14:50:40+0000"
-  },
-  {
-    "video": "2026-12-16-chat-de-whatsapp-gancho-b.mp4",
-    "caption": "captions/2026-12-16-chat-de-whatsapp-gancho-b.txt",
-    "portada_ms": 10200,
-    "hora": "2026-11-30T12:50:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "nota": "variante gancho B: título Los mejores momentos de tu grupo",
-    "link": "https://www.instagram.com/reel/DgXxIq4Tn2C/",
-    "publicado": "2026-11-30T15:51:36+0000"
-  },
-  {
-    "video": "2026-12-17-tele-sin-publicidad-v2-gancho-c.mp4",
-    "caption": "captions/2026-12-17-tele-sin-publicidad-v2-gancho-c.txt",
-    "portada_ms": 500,
-    "hora": "2026-11-30T13:50:00-03:00",
-    "estado": "publicado",
-    "prueba": "auto",
-    "nota": "variante de la v2 corta: título Chau publicidad en tu tele",
-    "link": "https://www.instagram.com/reel/DgX3_xzP3SJ/",
-    "publicado": "2026-11-30T16:51:30+0000"
-  },
-  {
-    "video": "2026-12-18-compu-lenta.mp4",
-    "caption": "captions/2026-12-18-compu-lenta.txt",
-    "portada_ms": 1100,
-    "hora": "2026-11-30T21:06:00-03:00",
-    "estado": "publicado",
-    "nota": "reel principal: ¿Tu compu anda lenta?",
-    "link": "https://www.instagram.com/reel/DgYqGQEzIIh/",
-    "publicado": "2026-12-01T00:09:21+0000"
-  },
-  {
-    "video": "2026-12-18-compu-lenta-gancho-b.mp4",
-    "caption": "captions/2026-12-18-compu-lenta-gancho-b.txt",
-    "portada_ms": 1100,
-    "hora": "2026-11-30T22:06:00-03:00",
-    "estado": "publicado",
-    "nota": "variante gancho B: título Antes de formatear tu compu",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgZF88fBMpw/",
-    "publicado": "2026-12-01T04:12:45+0000"
-  },
-  {
-    "video": "2026-12-18-compu-lenta-gancho-c.mp4",
-    "caption": "captions/2026-12-18-compu-lenta-gancho-c.txt",
-    "portada_ms": 1100,
-    "hora": "2026-11-30T23:06:00-03:00",
-    "estado": "publicado",
-    "nota": "variante gancho C: título Tu compu no está vieja",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgZF88nNxRS/",
-    "publicado": "2026-12-01T04:12:40+0000"
-  },
-  {
-    "video": "2026-12-19-presentacion-gratis.mp4",
-    "caption": "captions/2026-12-19-presentacion-gratis.txt",
-    "portada_ms": 1900,
-    "hora": "2026-12-01T19:40:00-03:00",
-    "estado": "publicado",
-    "nota": "gancho A: Tu presentación entera, gratis y en PowerPoint",
-    "prueba": "auto",
-    "link": "https://www.instagram.com/reel/DgbErIiR0iv/",
-    "publicado": "2026-12-01T22:40:14+0000"
-  },
-  {
-    "video": "2026-12-20-lo-que-claude-sabe.mp4",
-    "caption": "captions/2026-12-20-lo-que-claude-sabe.txt",
-    "portada_ms": 2400,
-    "hora": "2026-12-02T17:44:00-03:00",
-    "estado": "publicado",
-    "nota": "gancho A: ¿Qué sabe Claude de vos que nunca le contaste? (feed principal)",
-    "link": "https://www.instagram.com/reel/DgdcQOaqNd2/",
-    "publicado": "2026-12-02T20:44:37+0000"
-  },
-  {
-    "video": "2026-12-21-claude-wrapped.mp4",
-    "caption": "captions/2026-12-21-claude-wrapped.txt",
-    "portada_ms": 2650,
-    "hora": "2026-12-05T15:44:00-03:00",
-    "estado": "publicado",
-    "nota": "gancho A: Spotify Wrapped, pero de Claude (feed principal)",
-    "link": "https://www.instagram.com/reel/Dgk84fqB6AK/",
-    "publicado": "2026-12-05T18:44:23+0000"
-  },
-  {
-    "video": "2026-12-22-widgets-iphone.mp4",
-    "caption": "captions/2026-12-22-widgets-iphone.txt",
-    "portada_ms": 800,
-    "hora": "2026-12-15T17:47:00-03:00",
-    "estado": "publicado",
-    "nota": "gancho A: Tu pantalla de inicio, hecha por Claude (feed principal)",
-    "link": "https://www.instagram.com/reel/Dg-69Wosrd7/",
-    "publicado": "2026-12-15T20:47:46+0000"
-  }
+ {
+  "video": "2026-11-13-agente-de-ia.mp4",
+  "caption": "captions/2026-11-13-agente-de-ia.txt",
+  "portada_ms": 1000,
+  "hora": "2026-11-14T13:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DfuldP4EUjt/",
+  "publicado": "2026-11-14T16:00:43+0000"
+ },
+ {
+  "video": "2026-11-17-modo-fantasma.mp4",
+  "caption": "captions/2026-11-17-modo-fantasma.txt",
+  "portada_ms": 1900,
+  "hora": "2026-11-14T16:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/Dfu6DXsGQc8/",
+  "publicado": "2026-11-14T19:00:37+0000"
+ },
+ {
+  "video": "2026-11-16-cuenta-del-asado.mp4",
+  "caption": "captions/2026-11-16-cuenta-del-asado.txt",
+  "portada_ms": 2000,
+  "hora": "2026-11-14T20:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DfvtR9EiS1K/",
+  "publicado": "2026-11-15T02:28:19+0000"
+ },
+ {
+  "video": "2026-11-21-leer-benchmarks.mp4",
+  "caption": "captions/2026-11-21-leer-benchmarks.txt",
+  "portada_ms": 1000,
+  "hora": "2026-11-15T22:30:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DfyLaZ6ivd2/",
+  "publicado": "2026-11-16T01:30:19+0000"
+ },
+ {
+  "video": "2026-11-23-pregunta-a-tus-notas.mp4",
+  "caption": "captions/2026-11-23-pregunta-a-tus-notas.txt",
+  "portada_ms": 1000,
+  "hora": "2026-11-16T08:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DfzNlkYitkT/",
+  "publicado": "2026-11-16T11:08:42+0000"
+ },
+ {
+  "video": "2026-11-25-batalla-3d.mp4",
+  "caption": "captions/2026-11-25-batalla-3d.txt",
+  "portada_ms": 3400,
+  "hora": "2026-11-16T12:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/Dfz1fFame8D/",
+  "publicado": "2026-11-16T16:57:18+0000"
+ },
+ {
+  "video": "2026-11-28-que-es-la-terminal.mp4",
+  "caption": "captions/2026-11-28-que-es-la-terminal.txt",
+  "portada_ms": 1650,
+  "hora": "2026-11-16T18:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/Df0cHASmNGJ/",
+  "publicado": "2026-11-16T22:34:40+0000"
+ },
+ {
+  "video": "2026-11-29-que-es-una-api.mp4",
+  "caption": "captions/2026-11-29-que-es-una-api.txt",
+  "portada_ms": 1100,
+  "hora": "2026-11-17T08:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/Df1xp_UAXuJ/",
+  "publicado": "2026-11-17T11:01:59+0000"
+ },
+ {
+  "video": "2026-11-27-que-es-html.mp4",
+  "caption": "captions/2026-11-27-que-es-html.txt",
+  "portada_ms": 2600,
+  "hora": "2026-11-17T12:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/Df2NM2hDw5P/",
+  "publicado": "2026-11-17T15:02:52+0000"
+ },
+ {
+  "video": "2026-11-26-tokens.mp4",
+  "caption": "captions/2026-11-26-tokens.txt",
+  "portada_ms": 1900,
+  "hora": "2026-11-17T15:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/Df2hyAAD4mp/",
+  "publicado": "2026-11-17T18:02:30+0000"
+ },
+ {
+  "video": "2026-11-20-vacaciones-en-pizarra.mp4",
+  "caption": "captions/2026-11-20-vacaciones-en-pizarra.txt",
+  "portada_ms": 2000,
+  "hora": "2026-11-17T18:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/Df22WmXiWaT/",
+  "publicado": "2026-11-17T21:02:16+0000"
+ },
+ {
+  "video": "2026-11-18-la-ia-alucina.mp4",
+  "caption": "captions/2026-11-18-la-ia-alucina.txt",
+  "portada_ms": 1200,
+  "hora": "2026-11-18T08:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/Df4XGitAkqC/",
+  "publicado": "2026-11-18T11:08:04+0000"
+ },
+ {
+  "video": "2026-11-18-que-es-mcp.mp4",
+  "caption": "captions/2026-11-18-que-es-mcp.txt",
+  "portada_ms": 1000,
+  "hora": "2026-11-18T12:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/Df4yY1bDS3q/",
+  "publicado": "2026-11-18T15:06:27+0000"
+ },
+ {
+  "video": "2026-11-18-agente-v2.mp4",
+  "caption": "captions/2026-11-18-agente-v2.txt",
+  "portada_ms": 1200,
+  "hora": "2026-11-18T18:24:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/Df5dsJQj_nm/",
+  "publicado": "2026-11-18T21:24:29+0000"
+ },
+ {
+  "video": "2026-11-18-buen-prompt.mp4",
+  "caption": "captions/2026-11-18-buen-prompt.txt",
+  "portada_ms": 2000,
+  "hora": "2026-11-18T19:41:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/Df5mgjADMu5/",
+  "publicado": "2026-11-18T22:41:27+0000"
+ },
+ {
+  "video": "2026-11-30-vibe-coding.mp4",
+  "caption": "captions/2026-11-30-vibe-coding.txt",
+  "portada_ms": 4400,
+  "hora": "2026-11-19T14:59:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/Df7rClhFMyr/",
+  "publicado": "2026-11-19T17:59:58+0000"
+ },
+ {
+  "video": "2026-12-01-siete-palabras.mp4",
+  "caption": "captions/2026-12-01-siete-palabras.txt",
+  "portada_ms": 1300,
+  "hora": "2026-11-19T21:04:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/Df8U1eLCkoC/",
+  "publicado": "2026-11-20T00:04:52+0000"
+ },
+ {
+  "video": "2026-12-02-edita-no-corrijas.mp4",
+  "caption": "captions/2026-12-02-edita-no-corrijas.txt",
+  "portada_ms": 1400,
+  "hora": "2026-11-21T23:59:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgByankD6F5/",
+  "publicado": "2026-11-22T02:59:27+0000"
+ },
+ {
+  "video": "2026-12-03-claude-usa-tu-compu.mp4",
+  "caption": "captions/2026-12-03-claude-usa-tu-compu.txt",
+  "portada_ms": 1000,
+  "hora": "2026-11-22T11:44:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgDDDpnnCCA/",
+  "publicado": "2026-11-22T14:44:10+0000"
+ },
+ {
+  "video": "2026-12-04-roadmap-ia.mp4",
+  "caption": "captions/2026-12-04-roadmap-ia.txt",
+  "portada_ms": 1300,
+  "hora": "2026-11-22T12:49:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgDKlRGDPao/",
+  "publicado": "2026-11-22T15:49:50+0000"
+ },
+ {
+  "video": "2026-12-05-chat-eterno.mp4",
+  "caption": "captions/2026-12-05-chat-eterno.txt",
+  "portada_ms": 1200,
+  "hora": "2026-11-22T18:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgD7dOfAs2m/",
+  "publicado": "2026-11-22T22:57:03+0000"
+ },
+ {
+  "video": "2026-12-06-marca-invisible.mp4",
+  "caption": "captions/2026-12-06-marca-invisible.txt",
+  "portada_ms": 1200,
+  "hora": "2026-11-23T08:00:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgFPqg0mR83/",
+  "publicado": "2026-11-23T11:12:49+0000"
+ },
+ {
+  "video": "2026-12-07-riemann.mp4",
+  "caption": "captions/2026-12-07-riemann.txt",
+  "portada_ms": 1300,
+  "hora": "2026-11-23T16:27:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgGIPgyDv4-/",
+  "publicado": "2026-11-23T19:27:11+0000"
+ },
+ {
+  "video": "2026-12-08-como-lo-hizo-claude.mp4",
+  "caption": "captions/2026-12-08-como-lo-hizo-claude.txt",
+  "portada_ms": 1400,
+  "hora": "2026-11-23T20:20:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgGi_JZEe1g/",
+  "publicado": "2026-11-23T23:20:53+0000"
+ },
+ {
+  "video": "2026-12-10-cuatro-interruptores.mp4",
+  "caption": "captions/2026-12-10-cuatro-interruptores.txt",
+  "portada_ms": 1200,
+  "hora": "2026-11-24T20:43:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgJKWJnnDe5/",
+  "publicado": "2026-11-24T23:43:15+0000"
+ },
+ {
+  "video": "2026-12-12-claude-apps.mp4",
+  "caption": "captions/2026-12-12-claude-apps.txt",
+  "portada_ms": 1300,
+  "hora": "2026-11-25T08:23:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgKachBsA9l/",
+  "publicado": "2026-11-25T11:23:14+0000"
+ },
+ {
+  "video": "2026-12-13-cinco-apps.mp4",
+  "caption": "captions/2026-12-13-cinco-apps.txt",
+  "portada_ms": 1200,
+  "hora": "2026-11-25T17:19:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgLXzxaBCit/",
+  "publicado": "2026-11-25T20:19:25+0000"
+ },
+ {
+  "video": "2026-12-15-app-ajena.mp4",
+  "caption": "captions/2026-12-15-app-ajena.txt",
+  "portada_ms": 1600,
+  "hora": "2026-11-26T07:57:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgM8Q5RKWCH/",
+  "publicado": "2026-11-26T10:57:15+0000"
+ },
+ {
+  "video": "2026-11-26-file-structure.mp4",
+  "caption": "captions/2026-11-26-file-structure.txt",
+  "portada_ms": 4200,
+  "hora": "2026-11-26T18:11:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgOClTwgx4h/",
+  "publicado": "2026-11-26T21:11:36+0000"
+ },
+ {
+  "video": "2026-11-27-celular-viejo.mp4",
+  "caption": "captions/2026-11-27-celular-viejo.txt",
+  "portada_ms": 1500,
+  "hora": "2026-11-27T21:09:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgQ7x_Lvw4X/",
+  "publicado": "2026-11-28T00:09:57+0000"
+ },
+ {
+  "video": "2026-12-14-plugins.mp4",
+  "caption": "captions/2026-12-14-plugins.txt",
+  "portada_ms": 1600,
+  "hora": "2026-11-28T11:25:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgSdt2nuI-r/",
+  "publicado": "2026-11-28T14:25:44+0000",
+  "prueba": "auto"
+ },
+ {
+  "video": "2026-12-14-plugins-x1.1.mp4",
+  "caption": "captions/2026-12-14-plugins-x1.1.txt",
+  "portada_ms": 1455,
+  "hora": "2026-11-28T12:25:45-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgSko-RN5I1/",
+  "publicado": "2026-11-28T15:26:09+0000"
+ },
+ {
+  "video": "2026-11-28-consejo-de-asesores.mp4",
+  "caption": "captions/2026-11-28-consejo-de-asesores.txt",
+  "portada_ms": 2300,
+  "hora": "2026-11-28T14:00:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgSviRihV81/",
+  "publicado": "2026-11-28T17:01:44+0000"
+ },
+ {
+  "video": "2026-11-28-consejo-de-asesores-x1.1.mp4",
+  "caption": "captions/2026-11-28-consejo-de-asesores-x1.1.txt",
+  "portada_ms": 2091,
+  "hora": "2026-11-28T15:00:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgS2WzftXYa/",
+  "publicado": "2026-11-28T18:01:02+0000"
+ },
+ {
+  "video": "2026-11-29-claude-ve-videos.mp4",
+  "caption": "captions/2026-11-29-claude-ve-videos.txt",
+  "portada_ms": 2600,
+  "hora": "2026-11-28T12:19:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgSj5r7F21b/",
+  "publicado": "2026-11-28T15:19:48+0000",
+  "prueba": "auto"
+ },
+ {
+  "video": "2026-11-10-que-ia-usar-para-que.mp4",
+  "caption": "captions/2026-11-10-que-ia-usar-para-que.txt",
+  "portada_ms": 1500,
+  "hora": "2026-11-28T13:18:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgSqk-xqwO0/",
+  "publicado": "2026-11-28T16:18:06+0000"
+ },
+ {
+  "video": "2026-11-10-que-ia-usar-para-que-x1.1.mp4",
+  "caption": "captions/2026-11-10-que-ia-usar-para-que-x1.1.txt",
+  "portada_ms": 1364,
+  "hora": "2026-11-28T14:39:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgSz3qMudFc/",
+  "publicado": "2026-11-28T17:39:18+0000"
+ },
+ {
+  "video": "2026-11-29-claude-ve-videos-x1.1.mp4",
+  "caption": "captions/2026-11-29-claude-ve-videos-x1.1.txt",
+  "portada_ms": 2364,
+  "hora": "2026-11-28T15:03:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgS2sEBBoBu/",
+  "publicado": "2026-11-28T18:03:56+0000"
+ },
+ {
+  "video": "2026-11-29-claude-ve-videos.mp4",
+  "caption": "captions/2026-11-29-claude-ve-videos.txt",
+  "portada_ms": 2600,
+  "hora": "2026-11-28T18:18:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgTM7WtJd1c/",
+  "publicado": "2026-11-28T21:18:12+0000",
+  "nota": "reel común (no de prueba), mismo video que DgSj5r7F21b"
+ },
+ {
+  "video": "2026-11-28-consejo-de-asesores.mp4",
+  "caption": "captions/2026-11-28-consejo-de-asesores.txt",
+  "portada_ms": 2300,
+  "hora": "2026-11-28T20:14:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgTaM20hEE6/",
+  "publicado": "2026-11-28T23:14:15+0000",
+  "nota": "reel común (no de prueba), mismo video que DgSviRihV81"
+ },
+ {
+  "video": "2026-11-30-claude-revisa-tu-wifi.mp4",
+  "caption": "captions/2026-11-30-claude-revisa-tu-wifi.txt",
+  "portada_ms": 1600,
+  "estado": "publicado",
+  "hora": "2026-11-28T23:49:00-03:00",
+  "link": "https://www.instagram.com/reel/DgTy0TuMMpA/",
+  "publicado": "2026-11-29T02:49:21+0000",
+  "nota": "reel común"
+ },
+ {
+  "video": "2026-11-30-claude-revisa-tu-wifi.mp4",
+  "caption": "captions/2026-11-30-claude-revisa-tu-wifi.txt",
+  "portada_ms": 1600,
+  "estado": "publicado",
+  "hora": "2026-11-28T23:50:00-03:00",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgTy5g3uZYw/",
+  "publicado": "2026-11-29T02:50:20+0000",
+  "nota": "reel de prueba, mismo video"
+ },
+ {
+  "video": "2026-11-29-ias-en-minecraft-rapido.mp4",
+  "caption": "captions/2026-11-29-ias-en-minecraft-rapido.txt",
+  "portada_ms": 1545,
+  "estado": "publicado",
+  "hora": "2026-11-29T02:01:00-03:00",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgUB5swAWnw/",
+  "publicado": "2026-11-29T05:01:19+0000",
+  "nota": "reel de prueba, variante a 1,1x del Proyecto Sid"
+ },
+ {
+  "video": "2026-11-29-ias-en-minecraft-gancho-b.mp4",
+  "caption": "captions/2026-11-29-ias-en-minecraft-gancho-b.txt",
+  "portada_ms": 1700,
+  "estado": "publicado",
+  "hora": "2026-11-29T02:02:00-03:00",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgUB_fEq_WZ/",
+  "publicado": "2026-11-29T05:02:10+0000",
+  "nota": "reel de prueba, variante con el gancho B"
+ },
+ {
+  "video": "2026-11-29-ias-en-minecraft-gancho-c.mp4",
+  "caption": "captions/2026-11-29-ias-en-minecraft-gancho-c.txt",
+  "portada_ms": 1700,
+  "estado": "publicado",
+  "hora": "2026-11-29T02:03:00-03:00",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgUCKweirOo/",
+  "publicado": "2026-11-29T05:03:32+0000",
+  "nota": "reel de prueba, variante con el gancho C"
+ },
+ {
+  "video": "2026-11-29-ias-en-minecraft.mp4",
+  "caption": "captions/2026-11-29-ias-en-minecraft.txt",
+  "portada_ms": 1700,
+  "estado": "publicado",
+  "hora": "2026-11-29T02:56:00-03:00",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgUIMclBcrE/",
+  "publicado": "2026-11-29T05:56:29+0000",
+  "nota": "reel de prueba, versión original (gancho A) del Proyecto Sid"
+ },
+ {
+  "video": "2026-12-01-la-ia-que-chantajeo.mp4",
+  "caption": "captions/2026-12-01-la-ia-que-chantajeo.txt",
+  "portada_ms": 2900,
+  "hora": "2026-11-29T02:56:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgUIOjkhxyK/",
+  "publicado": "2026-11-29T05:56:46+0000"
+ },
+ {
+  "video": "2026-12-01-la-ia-que-chantajeo-x1.1.mp4",
+  "caption": "captions/2026-12-01-la-ia-que-chantajeo-x1.1.txt",
+  "portada_ms": 2636,
+  "hora": "2026-11-29T02:57:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgUIX5wSOOJ/",
+  "publicado": "2026-11-29T05:57:43+0000"
+ },
+ {
+  "video": "2026-11-28-consejo-de-asesores-v2.mp4",
+  "caption": "captions/2026-11-28-consejo-de-asesores-v2.txt",
+  "portada_ms": 3800,
+  "hora": "2026-11-29T13:01:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgVNfo8uRKr/",
+  "publicado": "2026-11-29T16:01:48+0000",
+  "nota": "reel de prueba, v2: gancho para cualquiera que use una IA"
+ },
+ {
+  "video": "2026-12-01-la-ia-que-chantajeo-v2.mp4",
+  "caption": "captions/2026-12-01-la-ia-que-chantajeo-v2.txt",
+  "portada_ms": 2000,
+  "hora": "2026-11-29T14:03:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgVUit8qxTn/",
+  "publicado": "2026-11-29T17:03:34+0000",
+  "nota": "reel de prueba, v2: resultado primero y final con el pedido de permiso"
+ },
+ {
+  "video": "2026-11-29-ias-en-minecraft-v2.mp4",
+  "caption": "captions/2026-11-29-ias-en-minecraft-v2.txt",
+  "portada_ms": 3900,
+  "hora": "2026-11-29T15:04:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgVbg7mTmLs/",
+  "publicado": "2026-11-29T18:04:23+0000",
+  "nota": "reel de prueba, v2: gancho B también en la voz"
+ },
+ {
+  "video": "2026-11-29-ias-en-minecraft-v2.mp4",
+  "caption": "captions/2026-11-29-ias-en-minecraft-v2.txt",
+  "portada_ms": 3900,
+  "hora": "2026-11-29T15:53:00-03:00",
+  "estado": "publicado",
+  "link": "https://www.instagram.com/reel/DgVhI8ZMRf0/",
+  "publicado": "2026-11-29T18:53:21+0000",
+  "nota": "v2 al feed principal (reel normal)"
+ },
+ {
+  "video": "2026-12-16-chat-de-whatsapp.mp4",
+  "caption": "captions/2026-12-16-chat-de-whatsapp.txt",
+  "portada_ms": 10200,
+  "hora": "2026-11-29T18:44:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgV0w6WiFf9/",
+  "publicado": "2026-11-29T21:44:51+0000",
+  "nota": "reel de prueba, gancho A (Le pasé mi grupo de WhatsApp a Claude)"
+ },
+ {
+  "video": "2026-12-17-tele-sin-publicidad.mp4",
+  "caption": "captions/2026-12-17-tele-sin-publicidad.txt",
+  "portada_ms": 1600,
+  "hora": "2026-11-29T22:40:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgWPtIoifC3/",
+  "publicado": "2026-11-30T01:40:15+0000",
+  "nota": "reel de prueba, gancho A (Sacale la publicidad a tu tele)"
+ },
+ {
+  "video": "2026-12-17-tele-sin-publicidad-gancho-b.mp4",
+  "caption": "captions/2026-12-17-tele-sin-publicidad-gancho-b.txt",
+  "portada_ms": 1600,
+  "hora": "2026-11-29T23:45:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgWXTV7hDWI/",
+  "publicado": "2026-11-30T02:46:37+0000",
+  "nota": "variante gancho B (Hackeá tu tele con Claude Code)"
+ },
+ {
+  "video": "2026-12-17-tele-sin-publicidad-v2.mp4",
+  "caption": "captions/2026-12-17-tele-sin-publicidad-v2.txt",
+  "portada_ms": 500,
+  "hora": "2026-11-30T08:50:00-03:00",
+  "estado": "borrado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgXVfztTJnO/",
+  "publicado": "2026-11-30T11:50:03+0000",
+  "nota": "v2 corta: salió horizontal (1920x1080, renderizada sin --size); borrado de Instagram el 30/11"
+ },
+ {
+  "video": "2026-12-17-tele-sin-publicidad-v2-vertical.mp4",
+  "caption": "captions/2026-12-17-tele-sin-publicidad-v2-vertical.txt",
+  "portada_ms": 500,
+  "hora": "2026-11-30T10:49:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgXjMb2Bcgj/",
+  "publicado": "2026-11-30T13:49:43+0000",
+  "nota": "v2 corta (21 s) corregida en vertical, título Hackeá tu tele con Claude Code"
+ },
+ {
+  "video": "2026-12-17-tele-sin-publicidad-v2-gancho-a.mp4",
+  "caption": "captions/2026-12-17-tele-sin-publicidad-v2-gancho-a.txt",
+  "portada_ms": 500,
+  "hora": "2026-11-30T11:50:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "nota": "variante de la v2 corta: título Sacale la publicidad a tu tele",
+  "link": "https://www.instagram.com/reel/DgXqKPXh487/",
+  "publicado": "2026-11-30T14:50:40+0000"
+ },
+ {
+  "video": "2026-12-16-chat-de-whatsapp-gancho-b.mp4",
+  "caption": "captions/2026-12-16-chat-de-whatsapp-gancho-b.txt",
+  "portada_ms": 10200,
+  "hora": "2026-11-30T12:50:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "nota": "variante gancho B: título Los mejores momentos de tu grupo",
+  "link": "https://www.instagram.com/reel/DgXxIq4Tn2C/",
+  "publicado": "2026-11-30T15:51:36+0000"
+ },
+ {
+  "video": "2026-12-17-tele-sin-publicidad-v2-gancho-c.mp4",
+  "caption": "captions/2026-12-17-tele-sin-publicidad-v2-gancho-c.txt",
+  "portada_ms": 500,
+  "hora": "2026-11-30T13:50:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "nota": "variante de la v2 corta: título Chau publicidad en tu tele",
+  "link": "https://www.instagram.com/reel/DgX3_xzP3SJ/",
+  "publicado": "2026-11-30T16:51:30+0000"
+ },
+ {
+  "video": "2026-12-18-compu-lenta.mp4",
+  "caption": "captions/2026-12-18-compu-lenta.txt",
+  "portada_ms": 1100,
+  "hora": "2026-11-30T21:06:00-03:00",
+  "estado": "publicado",
+  "nota": "reel principal: ¿Tu compu anda lenta?",
+  "link": "https://www.instagram.com/reel/DgYqGQEzIIh/",
+  "publicado": "2026-12-01T00:09:21+0000"
+ },
+ {
+  "video": "2026-12-18-compu-lenta-gancho-b.mp4",
+  "caption": "captions/2026-12-18-compu-lenta-gancho-b.txt",
+  "portada_ms": 1100,
+  "hora": "2026-11-30T22:06:00-03:00",
+  "estado": "publicado",
+  "nota": "variante gancho B: título Antes de formatear tu compu",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgZF88fBMpw/",
+  "publicado": "2026-12-01T04:12:45+0000"
+ },
+ {
+  "video": "2026-12-18-compu-lenta-gancho-c.mp4",
+  "caption": "captions/2026-12-18-compu-lenta-gancho-c.txt",
+  "portada_ms": 1100,
+  "hora": "2026-11-30T23:06:00-03:00",
+  "estado": "publicado",
+  "nota": "variante gancho C: título Tu compu no está vieja",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgZF88nNxRS/",
+  "publicado": "2026-12-01T04:12:40+0000"
+ },
+ {
+  "video": "2026-12-19-presentacion-gratis.mp4",
+  "caption": "captions/2026-12-19-presentacion-gratis.txt",
+  "portada_ms": 1900,
+  "hora": "2026-12-01T19:40:00-03:00",
+  "estado": "publicado",
+  "nota": "gancho A: Tu presentación entera, gratis y en PowerPoint",
+  "prueba": "auto",
+  "link": "https://www.instagram.com/reel/DgbErIiR0iv/",
+  "publicado": "2026-12-01T22:40:14+0000"
+ },
+ {
+  "video": "2026-12-20-lo-que-claude-sabe.mp4",
+  "caption": "captions/2026-12-20-lo-que-claude-sabe.txt",
+  "portada_ms": 2400,
+  "hora": "2026-12-02T17:44:00-03:00",
+  "estado": "publicado",
+  "nota": "gancho A: ¿Qué sabe Claude de vos que nunca le contaste? (feed principal)",
+  "link": "https://www.instagram.com/reel/DgdcQOaqNd2/",
+  "publicado": "2026-12-02T20:44:37+0000"
+ },
+ {
+  "video": "2026-12-21-claude-wrapped.mp4",
+  "caption": "captions/2026-12-21-claude-wrapped.txt",
+  "portada_ms": 2650,
+  "hora": "2026-12-05T15:44:00-03:00",
+  "estado": "publicado",
+  "nota": "gancho A: Spotify Wrapped, pero de Claude (feed principal)",
+  "link": "https://www.instagram.com/reel/Dgk84fqB6AK/",
+  "publicado": "2026-12-05T18:44:23+0000"
+ },
+ {
+  "video": "2026-12-22-widgets-iphone.mp4",
+  "caption": "captions/2026-12-22-widgets-iphone.txt",
+  "portada_ms": 800,
+  "hora": "2026-12-15T17:47:00-03:00",
+  "estado": "publicado",
+  "nota": "gancho A: Tu pantalla de inicio, hecha por Claude (feed principal)",
+  "link": "https://www.instagram.com/reel/Dg-69Wosrd7/",
+  "publicado": "2026-12-15T20:47:46+0000"
+ },
+ {
+  "video": "2026-12-22-widgets-iphone-rapido.mp4",
+  "caption": "captions/2026-12-22-widgets-iphone-rapido.txt",
+  "portada_ms": 727,
+  "hora": "2026-12-15T18:24:00-03:00",
+  "estado": "publicado",
+  "nota": "variante 1,1× (reel de prueba, auto)",
+  "link": "https://www.instagram.com/reel/Dg-_G76xOaQ/",
+  "publicado": "2026-12-15T21:24:05+0000"
+ },
+ {
+  "video": "2026-12-22-widgets-iphone-gancho-b.mp4",
+  "caption": "captions/2026-12-22-widgets-iphone-gancho-b.txt",
+  "portada_ms": 800,
+  "hora": "2026-12-15T18:24:00-03:00",
+  "estado": "publicado",
+  "nota": "gancho B: Le pedí a Claude un widget y ya está en mi iPhone (reel de prueba, auto)",
+  "link": "https://www.instagram.com/reel/Dg-_LDQphHb/",
+  "publicado": "2026-12-15T21:24:34+0000"
+ },
+ {
+  "video": "2026-12-22-widgets-iphone-gancho-c.mp4",
+  "caption": "captions/2026-12-22-widgets-iphone-gancho-c.txt",
+  "portada_ms": 800,
+  "hora": "2026-12-15T18:25:00-03:00",
+  "estado": "publicado",
+  "nota": "gancho C: ¿Tu próxima reunión, sin abrir ninguna app? (reel de prueba, auto)",
+  "link": "https://www.instagram.com/reel/Dg-_OyMtw-_/",
+  "publicado": "2026-12-15T21:25:00+0000"
+ }
 ]
