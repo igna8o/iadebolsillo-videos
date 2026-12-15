@@ -687,5 +687,15 @@
   "nota": "gancho C: ¿Tu próxima reunión, sin abrir ninguna app? (reel de prueba, auto)",
   "link": "https://www.instagram.com/reel/Dg-_OyMtw-_/",
   "publicado": "2026-12-15T21:25:00+0000"
+ },
+ {
+  "video": "2026-12-15-claude-duet-llego.mp4",
+  "caption": "captions/2026-12-15-claude-duet-llego.txt",
+  "portada_ms": 950,
+  "hora": "2026-12-15T20:03:00-03:00",
+  "estado": "publicado",
+  "nota": "gancho A, feed principal (a mano por la API)",
+  "link": "https://www.instagram.com/reel/Dg_KclvTTpC/",
+  "publicado": "2026-12-15T23:03:11+0000"
  }
 ]
