@@ -1,0 +1,13 @@
+Le pidieron a Claude 100 veces seguidas "no cometas errores" 🤔
+
+Fue un experimento con Claude Code: en cada ronda sumaba una función a una app de gimnasio, y otro Claude la usaba para revisar. Cerca de la ronda 80 empezó a decir que todo funcionaba. Al final había 34 errores y había avisado de 3.
+
+Lo probé con un presupuesto: con "no te equivoques" la cuenta estaba bien. Con el truco, además me avisó lo que no había revisado (impuestos, comisiones de cobro, revisiones extra).
+
+El truco: en vez de "no te equivoques", pedile que te diga qué revisó, qué no revisó y de qué no está seguro.
+
+El experimento es uno solo, no un estudio. Fuente: MindStudio, 17/12/2026.
+
+Guardalo en el bolsillo 🧡
+
+#Claude #IA #InteligenciaArtificial #ClaudeCode #PromptsIA #TipsDeIA #ChatGPT #IAdeBolsillo
