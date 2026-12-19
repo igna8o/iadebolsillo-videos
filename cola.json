@@ -707,5 +707,13 @@
   "nota": "versión larga, gancho A, feed principal (a mano por la API)",
   "link": "https://www.instagram.com/reel/DhIubDlgkkA/",
   "publicado": "2026-12-19T16:10:50+0000"
+ },
+ {
+  "video": "2026-12-24-abueloos.mp4",
+  "caption": "captions/2026-12-24-abueloos.txt",
+  "portada_ms": 4550,
+  "hora": "2026-12-19T16:00:00-03:00",
+  "estado": "manual",
+  "nota": "gancho A, feed principal (a mano por la API a las 16:00)"
  }
 ]
