@@ -1,0 +1,13 @@
+¿A tu abuela se le desconfigura el celu? 📱
+
+Alguien conectó el Android de su abuela a Claude para sacarle las apps que no usaba y simplificarlo. De ahí salió AbueloOS: las caras de la familia para llamar con un toque, los remedios avisados en voz alta y botones gigantes que no se pueden desconfigurar sin querer.
+
+Desde tu celular (iPhone o Android) le cambiás los contactos y los remedios, y ves su batería.
+
+Es gratis y de código abierto (está en GitHub). Pide Android 9 o más, una compu con cable y resetear el celu de fábrica. Ojo: es un proyecto nuevo y sus creadores avisan que todavía lo probaron poco en celulares de verdad. Hacé una copia de lo importante antes.
+
+Lo que cargues (contactos, remedios, ubicación) son datos de tu familia: no los compartas en público.
+
+Guardalo en el bolsillo 🧡
+
+#Claude #IA #InteligenciaArtificial #Android #Abuelos #AdultosMayores #Tecnologia #CodigoAbierto #TipsDeIA #IAdeBolsillo
