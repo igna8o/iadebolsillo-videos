@@ -1,0 +1,21 @@
+Le mandé 4 fotos de mi cuarto a la IA y me lo devolvió en 3D 🛏️
+
+Lo girás con el dedo, caminás adentro, apagás la luz y hasta sacás el desorden. Es una página web que se abre en el celu.
+
+Sacá una foto desde cada esquina, subilas a Claude y pegá esto:
+
+"Te paso 4 fotos de mi cuarto, sacadas desde cada esquina. Armame un modelo 3D del cuarto en una sola página web que pueda abrir en el celular.
+- Calculá las medidas aproximadas con las fotos y respetá dónde están los muebles, la puerta y la ventana.
+- Copiá los colores y materiales que se ven.
+- Quiero tres vistas: una maqueta que pueda girar con el dedo, una para caminar adentro y una planta con las medidas.
+- Agregá botones para prender la luz, abrir la puerta y sacar el desorden.
+- Agregá un botón por cada foto que me pare justo donde la saqué.
+Si algo no se ve en las fotos, inventalo con sentido común y avisame qué inventaste."
+
+Lo hice con Claude Opus 5.6, que viene en los planes pagos. En el gratis no lo probé. Las medidas son aproximadas: para comprar un mueble, usá el metro. Y si la primera versión sale floja, pedile los arreglos de a uno.
+
+Antes de subir las fotos, sacá de la vista documentos, caras y pantallas.
+
+Guardalo en el bolsillo 🧡
+
+#Claude #IA #InteligenciaArtificial #ClaudeOpus #3D #Decoracion #Habitacion #Tecnologia #TipsDeIA #IAdeBolsillo
