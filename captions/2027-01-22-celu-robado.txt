@@ -1,0 +1,13 @@
+Configuración → Google → Todos los servicios → Protección ante robo.
+
+Prendé:
+1. Bloqueo por detección de robo
+2. Bloqueo de dispositivo sin conexión
+
+Es gratis. Pide Android 10 o más nuevo y tener bloqueo de pantalla, y no está en todos los modelos. No es infalible.
+
+Si ya te lo robaron, entrá a android.com/lock desde otro equipo (conviene dejarlo activado antes).
+
+Mandáselo al que camina con el celu en la mano.
+
+#IAdeBolsillo #InteligenciaArtificial #Android #Celular #Seguridad #Robo

@@ -1,0 +1,9 @@
+Sacale una foto a cada hoja y pedile a la IA: "Pasá esta receta a texto, con ingredientes y pasos. Si algo no se lee, marcámelo, no lo inventes".
+
+Después pedile un recetario en PDF para imprimir.
+
+Revisá las cantidades con ella, porque a veces lee mal un número.
+
+¿Qué receta de tu abuela salvarías vos?
+
+#IAdeBolsillo #InteligenciaArtificial #Recetas #Abuela #Cocina #Familia
