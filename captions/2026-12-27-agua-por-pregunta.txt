@@ -1,0 +1,15 @@
+¿Cada pregunta a la IA gasta una botella de agua? Según Google, no: unas cinco gotas (0,26 ml). Y de luz, menos de nueve segundos de tele.
+
+La letra chica:
+• Es un dato de Google, de agosto de 2025, sin control de afuera.
+• Es solo texto: no cuenta fotos ni videos.
+• Es la pregunta del medio, la mediana. Las largas gastan más.
+• Otras empresas dan otros números: OpenAI habló de 0,34 Wh por consulta; Google, de 0,24.
+
+Una pregunta es poco. Todas juntas, no: y Google no dice cuántas recibe por día.
+
+¿Cuántas gotas gastaste vos hoy?
+
+Fuentes: Google Cloud y MIT Technology Review, agosto de 2025.
+
+#IAdeBolsillo #InteligenciaArtificial #Agua #MedioAmbiente #Gemini #ChatGPT

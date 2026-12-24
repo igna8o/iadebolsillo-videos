@@ -1,0 +1,11 @@
+Decís ChatGPT todos los días. ¿Y GPT qué es?
+
+G, generativo: arma texto nuevo.
+P, preentrenado: antes de hablar con vos, ya leyó muchísimo.
+T, transformer: mira toda la frase junta para entender qué va con qué.
+
+En criollo: leyó un montón y calcula qué palabra sigue. Por eso a veces inventa, y lo importante conviene chequearlo.
+
+¿Lo sabías, o te enteraste recién?
+
+#IAdeBolsillo #InteligenciaArtificial #ChatGPT #GPT #AprenderIA #Tecnologia
