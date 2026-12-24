@@ -1086,5 +1086,99 @@
   "nota": "gancho A, reel de prueba (a mano por la API); video y caption en la rama pruebas-2026-12-22",
   "link": "https://www.instagram.com/reel/DhSMSnhuvwz/",
   "publicado": "2026-12-23T05:24:00-03:00"
+ },
+ {
+  "video": "2026-12-26-gracias-chatgpt.mp4",
+  "caption": "captions/2026-12-26-gracias-chatgpt.txt",
+  "portada_ms": 1000,
+  "hora": "2026-12-24T11:39:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "nota": "gancho A, reel de prueba (a mano por la API)",
+  "link": "https://www.instagram.com/reel/DhVb7LqPLGH/",
+  "publicado": "2026-12-24T11:39:15-03:00"
+ },
+ {
+  "video": "2027-01-02-tablet-vieja.mp4",
+  "caption": "captions/2027-01-02-tablet-vieja.txt",
+  "portada_ms": 1000,
+  "hora": "2026-12-24T11:39:00-03:00",
+  "estado": "publicado",
+  "nota": "gancho A, feed principal (a mano por la API): copia del reel de prueba del 22-23/12; video y caption en la rama pruebas-2026-12-22",
+  "link": "https://www.instagram.com/reel/DhVb_V7THcQ/",
+  "publicado": "2026-12-24T11:39:51-03:00"
+ },
+ {
+  "video": "2027-01-05-ia-y-trabajo.mp4",
+  "caption": "captions/2027-01-05-ia-y-trabajo.txt",
+  "portada_ms": 1000,
+  "hora": "2026-12-24T12:09:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "nota": "gancho A, reel de prueba (a mano por la API)",
+  "link": "https://www.instagram.com/reel/DhVfcDfS9Bw/",
+  "publicado": "2026-12-24T12:09:58-03:00"
+ },
+ {
+  "video": "2027-01-22-celu-robado.mp4",
+  "caption": "captions/2027-01-22-celu-robado.txt",
+  "portada_ms": 2200,
+  "hora": "2026-12-24T12:10:00-03:00",
+  "estado": "publicado",
+  "nota": "gancho A, feed principal (a mano por la API): copia del reel de prueba del 22-23/12; video y caption en la rama pruebas-2026-12-22",
+  "link": "https://www.instagram.com/reel/DhVfgYntS1R/",
+  "publicado": "2026-12-24T12:10:33-03:00"
+ },
+ {
+  "video": "2026-12-28-que-significa-gpt.mp4",
+  "caption": "captions/2026-12-28-que-significa-gpt.txt",
+  "portada_ms": 3600,
+  "hora": "2026-12-24T12:40:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "nota": "gancho A, reel de prueba (a mano por la API)",
+  "link": "https://www.instagram.com/reel/DhVi2qkhBiS/",
+  "publicado": "2026-12-24T12:40:09-03:00"
+ },
+ {
+  "video": "2027-01-05-contrato-de-alquiler.mp4",
+  "caption": "captions/2027-01-05-contrato-de-alquiler.txt",
+  "portada_ms": 1200,
+  "hora": "2026-12-24T12:41:00-03:00",
+  "estado": "publicado",
+  "nota": "gancho A, feed principal (a mano por la API): copia del reel de prueba del 22-23/12; video y caption en la rama pruebas-2026-12-22",
+  "link": "https://www.instagram.com/reel/DhVjDTUzuWN/",
+  "publicado": "2026-12-24T12:41:32-03:00"
+ },
+ {
+  "video": "2026-12-27-agua-por-pregunta.mp4",
+  "caption": "captions/2026-12-27-agua-por-pregunta.txt",
+  "portada_ms": 1000,
+  "hora": "2026-12-24T13:09:00-03:00",
+  "estado": "publicado",
+  "prueba": "auto",
+  "nota": "gancho A, reel de prueba (a mano por la API)",
+  "link": "https://www.instagram.com/reel/DhVmR3qOEAT/",
+  "publicado": "2026-12-24T13:09:41-03:00"
+ },
+ {
+  "video": "2026-12-23-wifi-para-visitas.mp4",
+  "caption": "captions/2026-12-23-wifi-para-visitas.txt",
+  "portada_ms": 2100,
+  "hora": "2026-12-24T13:10:00-03:00",
+  "estado": "publicado",
+  "nota": "gancho A, feed principal (a mano por la API): copia del reel de prueba del 22-23/12; video y caption en la rama pruebas-2026-12-22",
+  "link": "https://www.instagram.com/reel/DhVmVntAlid/",
+  "publicado": "2026-12-24T13:10:16-03:00"
+ },
+ {
+  "video": "2026-12-30-modem-viejo.mp4",
+  "caption": "captions/2026-12-30-modem-viejo.txt",
+  "portada_ms": 2600,
+  "hora": "2026-12-24T13:40:00-03:00",
+  "estado": "publicado",
+  "nota": "gancho A, feed principal (a mano por la API): copia del reel de prueba del 22-23/12; video y caption en la rama pruebas-2026-12-22",
+  "link": "https://www.instagram.com/reel/DhVpxn-SCp9/",
+  "publicado": "2026-12-24T13:40:11-03:00"
  }
 ]
